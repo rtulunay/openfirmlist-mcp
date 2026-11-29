@@ -1,7 +1,7 @@
 {
   "name": "openfirmlist",
   "displayName": "OpenFirmList",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Search 3.42M+ global B2B manufacturers, suppliers, and workshops across 124 countries by product, 4-digit HS/GTIP code, certification, and location via OpenFirmList's 5-tool remote MCP server.",
   "author": {
     "name": "Liv Yazılım ve Danışmanlık Ltd. Şti.",
@@ -13,6 +13,6 @@
   "suggestedPrompts": [
     "Find ISO-9001 certified CNC machining manufacturers in Bursa, Turkey",
     "Search for olive oil producers under HS code 1509 in Turkey",
-    "Check my claimed company and show which sectors buy our products"
+    "Check my claimed company and list potential textile buyers in Denizli with 50+ employees"
   ]
 }
