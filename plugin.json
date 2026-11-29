@@ -1,8 +1,8 @@
 {
   "name": "openfirmlist",
   "displayName": "OpenFirmList",
-  "version": "1.0.0",
-  "description": "Search 3.38M+ global B2B manufacturers, suppliers, and workshops by product, 4-digit HS/GTIP code, certification, and location via OpenFirmList's remote MCP server.",
+  "version": "1.1.0",
+  "description": "Search 3.42M+ global B2B manufacturers, suppliers, and workshops across 124 countries by product, 4-digit HS/GTIP code, certification, and location via OpenFirmList's 5-tool remote MCP server.",
   "author": {
     "name": "Liv Yazılım ve Danışmanlık Ltd. Şti.",
     "url": "https://openfirmlist.com"
@@ -13,6 +13,6 @@
   "suggestedPrompts": [
     "Find ISO-9001 certified CNC machining manufacturers in Bursa, Turkey",
     "Search for olive oil producers under HS code 1509 in Turkey",
-    "List plastic injection mold makers within 50 km of Bursa and summarize their capabilities"
+    "Check my claimed company and show which sectors buy our products"
   ]
 }
